@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: light;
   --navy: #101f31;
   --ink: #162537;
@@ -19,7 +19,7 @@ a:focus-visible { outline: 3px solid #d18533; outline-offset: 5px; }
 .header, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
 .header { min-height: 82px; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; }
-.mark { background: var(--navy); color: var(--mint); font-size: 1.25rem; font-weight: 900; font-style: italic; letter-spacing: -.06em; padding: .52rem .63rem; }
+.brand-logo { display: block; width: 54px; height: 54px; border-radius: 50%; }
 .brand-name { font-weight: 850; letter-spacing: .04em; line-height: 1.1; }
 .brand-name span { display: block; font-weight: 650; font-size: .75rem; margin-top: .28rem; letter-spacing: .09em; }
 nav, .actions, .review-links { display: flex; align-items: center; flex-wrap: wrap; gap: 1.4rem; }
