@@ -1,33 +1,21 @@
-const quoteForm = document.querySelector(".quote-form");
+﻿const quoteForm = document.querySelector(".quote-form");
 const status = quoteForm.querySelector(".quote-status");
-const copyField = quoteForm.querySelector(".quote-copy");
-const summary = copyField.querySelector("textarea");
+const emailLink = quoteForm.querySelector(".quote-email");
 
 quoteForm.hidden = false;
 
-quoteForm.addEventListener("input", () => {
-  status.textContent = "";
-  copyField.hidden = true;
-});
-
-quoteForm.addEventListener("submit", async (event) => {
+quoteForm.addEventListener("submit", (event) => {
   event.preventDefault();
   const fields = new FormData(quoteForm);
-  const project = [
-    `Project type: ${fields.get("type")}`,
+  const type = fields.get("type");
+  const subject = `RPM Painting quote request - ${type}`;
+  const body = [
+    `Project type: ${type}`,
     `Project location: ${fields.get("location").trim()}`,
     "",
     fields.get("details").trim(),
-  ].join("\n");
+  ].join("\r\n");
 
-  try {
-    await navigator.clipboard.writeText(project);
-    status.textContent = "Project details copied.";
-  } catch {
-    summary.value = project;
-    copyField.hidden = false;
-    summary.focus();
-    summary.select();
-    status.textContent = "Copy the selected details to save them for later.";
-  }
+  status.textContent = "Review the draft in your email app and send it there.";
+  window.location.href = `${emailLink.href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
