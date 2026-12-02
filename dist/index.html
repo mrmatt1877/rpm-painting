@@ -119,9 +119,9 @@
           <h2 id="quote-title">Request a quote</h2>
           <p>Tell us where the project is, what needs painting, and when you’d like the work done.</p>
         </div>
-        <form class="quote-form" hidden>
-          <h3>Email your project details</h3>
-          <p>Open a draft in your email app, then review and send it.</p>
+        <form class="quote-form" method="post">
+          <h3>Tell us about your project</h3>
+          <p>Provide a phone number or email address so we can follow up.</p>
           <div class="quote-fields">
             <label>Project type
               <select name="type" required>
@@ -134,12 +134,20 @@
               <input name="location" type="text" required maxlength="100">
             </label>
           </div>
+          <div class="quote-fields" role="group" aria-label="How to reach you">
+            <label>Phone number
+              <input name="phone" type="tel" autocomplete="tel" maxlength="50" aria-describedby="contact-hint">
+            </label>
+            <label>Email address
+              <input name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="contact-hint">
+            </label>
+          </div>
+          <p id="contact-hint">Enter at least one contact method.</p>
           <label>What would you like painted?
             <textarea name="details" rows="4" maxlength="1500" required placeholder="Include the areas to paint and your preferred timeline."></textarea>
           </label>
-          <button class="button email-button" type="submit">Open email draft</button>
-          <p class="quote-status" role="status"></p>
-          <p><a class="quote-email" href="mailto:Matt@rpm-painting.com">Email RPM Painting directly</a></p>
+          <button class="button email-button" type="submit" disabled>Send quote request</button>
+          <p class="quote-status" role="status">Online quote submission is temporarily unavailable.</p>
 
         </form>
       </div>
