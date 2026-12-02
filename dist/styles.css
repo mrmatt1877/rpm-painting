@@ -66,8 +66,7 @@ figure { margin: 0; }
 .reviews .review-links { gap: .5rem 1rem; }
 .review-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .review-card { display: flex; flex-direction: column; padding: clamp(1.25rem, 2.5vw, 2rem); background: var(--paper); border: 1px solid var(--line); border-top: 3px solid #78a99b; }
-.review-card h3, .review-card blockquote { font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.25; font-weight: 750; letter-spacing: -.025em; }
-.review-card blockquote { margin: 0; }
+.review-card h3 { font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.25; font-weight: 750; letter-spacing: -.025em; }
 .review-card p { margin: .65rem 0 0; color: var(--muted); }
 .review-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .8rem; margin-top: auto; padding-top: 1.25rem; color: var(--muted); font-size: .875rem; }
 .review-meta a { color: var(--green); }
