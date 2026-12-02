@@ -4,24 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RPM Painting, LLC | Commercial &amp; Residential Painting in High Point, NC</title>
-  <meta name="description" content="RPM Painting, LLC is a High Point, NC painting contractor. Explore commercial and residential painting services and request a free estimate.">
+  <meta name="description" content="RPM Painting, LLC is a High Point, NC painting contractor. Explore commercial and residential painting services and request a quote.">
   <meta name="theme-color" content="#101f31">
   <link rel="stylesheet" href="styles.css">
+  <script src="quote.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="./" aria-label="RPM Painting, LLC home"><img class="brand-logo" src="assets/rpm-logo.jpg" alt="" width="54" height="54"><span class="brand-name">PAINTING<span>HIGH POINT, NC</span></span></a>
-    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#reviews">Reviews</a><a class="nav-cta" href="#estimate">Get an estimate</a></nav>
+    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#reviews">Reviews</a><a class="nav-cta" href="#quote">Request a quote</a></nav>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span></span> HIGH POINT, NORTH CAROLINA</p>
-          <h1 id="hero-title">Commercial painting.<br><em>Residential, too.</em></h1>
-          <p>RPM Painting works with businesses and property managers. We also welcome painting projects from homeowners.</p>
-          <div class="actions"><a class="button" href="#estimate">Request a free estimate</a><a class="text-link" href="#services">Explore services</a></div>
+          <h1 id="hero-title">Commercial &amp;<br><em>residential painting</em></h1>
+          <p>Based in High Point, RPM Painting works with businesses, property managers, and homeowners.</p>
+          <div class="actions"><a class="button" href="#quote">Request a quote</a><a class="text-link" href="#services">Explore services</a></div>
         </div>
         <figure class="hero-photo">
           <img src="assets/commercial.jpg" alt="Contemporary commercial building with a navy facade and large windows" width="1536" height="1024" fetchpriority="high">
@@ -36,14 +37,14 @@
           <div class="swatches" aria-hidden="true"><span></span><span></span><span></span></div>
           <h3>Commercial painting</h3>
           <p>Tell us about your property, the areas you need painted and your project timeline. We work with businesses and property managers on commercial painting projects.</p>
-          <a class="text-link" href="#estimate">Discuss a commercial project</a>
+          <a class="text-link" href="#quote">Discuss a commercial project</a>
         </article>
         <article class="service residential">
           <figure><img src="assets/residential.jpg" alt="House with pale blue-gray siding, white trim and a green front door" width="1536" height="1024" loading="lazy"><figcaption>Illustrative photo</figcaption></figure>
           <div class="service-copy">
             <h3>Residential painting</h3>
             <p>Planning a room refresh or a larger home painting project? Tell us what you’d like painted and when you’d like to get started.</p>
-            <a class="text-link" href="#estimate">Discuss a home project</a>
+            <a class="text-link" href="#quote">Discuss a home project</a>
           </div>
         </article>
       </div>
@@ -62,18 +63,42 @@
         <figure class="quote">
           <span class="quote-mark" aria-hidden="true">“</span>
           <blockquote>They were professional, fast, and we love our new color.</blockquote>
-          <figcaption>Connor H. · Angi verified review · May 2022</figcaption>
+          <figcaption>Verified Angi review · May 2022</figcaption>
         </figure>
       </div>
     </section>
-    <section id="estimate" class="estimate" aria-labelledby="estimate-title">
+    <section id="quote" class="estimate" aria-labelledby="quote-title">
       <div class="wrap estimate-inner">
-        <div>
-          <p class="eyebrow"><span></span> FREE ESTIMATES</p>
-          <h2 id="estimate-title">Tell us what you need painted.</h2>
-          <p>Include your project location, the areas you’d like painted and your ideal timeline when you request a quote.</p>
+        <div class="quote-intro">
+          <p class="eyebrow"><span></span> COMMERCIAL &amp; RESIDENTIAL</p>
+          <h2 id="quote-title">Request a quote</h2>
+          <p>Tell us where the project is, what needs painting, and when you’d like the work done.</p>
+          <a class="button" href="https://www.angi.com/companylist/us/nc/high-point/rpm-painting-llc-reviews-1.htm">Request a quote on Angi</a>
         </div>
-        <a class="button" href="https://www.angi.com/companylist/us/nc/high-point/rpm-painting-llc-reviews-1.htm">Request a quote on Angi</a>
+        <form class="quote-form" hidden>
+          <h3>Prepare your project details</h3>
+          <p>Copy your details and paste them into your Angi request.</p>
+          <div class="quote-fields">
+            <label>Project type
+              <select name="type" required>
+                <option value="">Choose a project type</option>
+                <option>Commercial</option>
+                <option>Residential</option>
+              </select>
+            </label>
+            <label>Project city or ZIP
+              <input name="location" type="text" required maxlength="100">
+            </label>
+          </div>
+          <label>What would you like painted?
+            <textarea name="details" rows="4" maxlength="1500" required placeholder="Include the areas to paint and your preferred timeline."></textarea>
+          </label>
+          <button class="button copy-button" type="submit">Copy project details</button>
+          <p class="quote-status" role="status"></p>
+          <label class="quote-copy" hidden>Project summary
+            <textarea rows="5" readonly></textarea>
+          </label>
+        </form>
       </div>
     </section>
   </main>
