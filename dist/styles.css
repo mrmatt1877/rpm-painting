@@ -62,7 +62,6 @@ figure { margin: 0; }
 .reviews { background: #edf3f2; padding-block: clamp(3rem, 6vw, 5rem); }
 .reviews-grid { align-items: center; }
 .quote { border-left: 3px solid #78a99b; padding: .35rem 0 .5rem 1.5rem; }
-.quote-mark { display: block; font-family: Georgia, serif; font-size: 4.25rem; line-height: .65; color: var(--green); }
 blockquote { margin: .1rem 0 .9rem; font-size: clamp(1.45rem, 3vw, 2.2rem); font-weight: 650; line-height: 1.2; letter-spacing: -.03em; }
 .quote figcaption { color: var(--muted); }
 .estimate-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: clamp(3rem, 6vw, 5rem); }
