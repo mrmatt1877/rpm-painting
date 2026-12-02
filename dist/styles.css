@@ -49,9 +49,9 @@ figure { margin: 0; }
 .hero-photo figcaption, .residential figure figcaption { position: absolute; right: .55rem; bottom: .55rem; color: white; background: #101f31; padding: .28rem .5rem; font-size: .8rem; }
 .section { padding-block: clamp(3rem, 6vw, 5.75rem); }
 .section-intro { margin-bottom: 1.75rem; }
-.services, .reviews-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
 .service { border: 1px solid var(--line); overflow: hidden; }
-.service p, .reviews p:not(.eyebrow) { color: var(--muted); max-width: 38ch; }
+.service p { color: var(--muted); max-width: 38ch; }
 .commercial { background: #e6efed; padding: clamp(1.4rem, 3.5vw, 3rem); display: flex; flex-direction: column; align-items: start; justify-content: center; }
 .swatches { display: flex; gap: .5rem; margin-bottom: 1.65rem; }
 .swatches span { width: 2.5rem; height: 2.5rem; background: var(--navy); }
@@ -59,11 +59,22 @@ figure { margin: 0; }
 .swatches span:nth-child(3) { background: #96bdac; }
 .residential img { aspect-ratio: 3 / 1; object-position: center 54%; }
 .service-copy { padding: clamp(1.4rem, 3vw, 2rem); }
-.reviews { background: #edf3f2; padding-block: clamp(3rem, 6vw, 5rem); }
-.reviews-grid { align-items: center; }
-.quote { border-left: 3px solid #78a99b; padding: .35rem 0 .5rem 1.5rem; }
-blockquote { margin: .1rem 0 .9rem; font-size: clamp(1.45rem, 3vw, 2.2rem); font-weight: 650; line-height: 1.2; letter-spacing: -.03em; }
-.quote figcaption { color: var(--muted); }
+.reviews { background: #edf3f2; }
+.reviews-intro { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; }
+.reviews-rating p { margin: 0 0 .35rem; color: var(--muted); }
+.reviews-rating strong { color: var(--ink); }
+.reviews .review-links { gap: .5rem 1rem; }
+.review-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.review-card { display: flex; flex-direction: column; padding: clamp(1.25rem, 2.5vw, 2rem); background: var(--paper); border: 1px solid var(--line); border-top: 3px solid #78a99b; }
+.review-card h3, .review-card blockquote { font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.25; font-weight: 750; letter-spacing: -.025em; }
+.review-card blockquote { margin: 0; }
+.review-card p { margin: .65rem 0 0; color: var(--muted); }
+.review-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .8rem; margin-top: auto; padding-top: 1.25rem; color: var(--muted); font-size: .875rem; }
+.review-meta a { color: var(--green); }
+@media (max-width: 800px) {
+  .review-cards { grid-template-columns: 1fr; }
+}
+
 .estimate-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: clamp(3rem, 6vw, 5rem); }
 .estimate-inner p:not(.eyebrow) { margin-bottom: 0; }
 .estimate-inner .button { flex-shrink: 0; }
@@ -78,8 +89,8 @@ blockquote { margin: .1rem 0 .9rem; font-size: clamp(1.45rem, 3vw, 2.2rem); font
   .wrap { width: calc(100% - 32px); }
   .header { flex-wrap: wrap; padding-block: .9rem; gap: .7rem; }
   nav { gap: .85rem; }
-  .services, .reviews-grid { grid-template-columns: 1fr; }
-  .reviews-grid { gap: 2rem; }
+  .services { grid-template-columns: 1fr; }
+
   .footer { gap: .75rem 1rem; }
 }
 
@@ -105,12 +116,6 @@ blockquote { margin: .1rem 0 .9rem; font-size: clamp(1.45rem, 3vw, 2.2rem); font
   .quote-fields { grid-template-columns: 1fr; gap: 0; }
 }
 
-.review-cards { display: grid; gap: 1rem; }
-.review-summary, .review-cards .quote { padding: 1rem 1.2rem; background: var(--paper); }
-.review-summary { border-left: 3px solid #78a99b; color: var(--muted); font-size: .9rem; }
-.review-summary h3 { color: var(--ink); font-size: 1.15rem; letter-spacing: -.02em; }
-.reviews .review-summary p { margin: .4rem 0 .55rem; max-width: none; font-size: 1rem; }
-.review-summary a, .quote figcaption a { color: var(--green); font-weight: 700; text-underline-offset: .2em; }
 
 .email-button { border: 0; cursor: pointer; font: inherit; font-weight: 800; }
 .email-button:disabled { opacity: .72; cursor: not-allowed; }
