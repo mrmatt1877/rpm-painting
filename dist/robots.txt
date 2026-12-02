@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rpm-painting-high-point.neighborlyflame16.chatgpt.site/sitemap.xml
