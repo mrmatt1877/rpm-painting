@@ -1,4 +1,4 @@
-﻿const quoteForm = document.querySelector(".quote-form");
+const quoteForm = document.querySelector(".quote-form");
 const status = quoteForm.querySelector(".quote-status");
 const copyField = quoteForm.querySelector(".quote-copy");
 const summary = copyField.querySelector("textarea");
@@ -22,12 +22,12 @@ quoteForm.addEventListener("submit", async (event) => {
 
   try {
     await navigator.clipboard.writeText(project);
-    status.textContent = "Copied. Open Angi to submit your quote request.";
+    status.textContent = "Project details copied.";
   } catch {
     summary.value = project;
     copyField.hidden = false;
     summary.focus();
     summary.select();
-    status.textContent = "Copy the selected details and paste them into your Angi request.";
+    status.textContent = "Copy the selected details to save them for later.";
   }
 });
